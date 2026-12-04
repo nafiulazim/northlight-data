@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PhysioCare: what your patients say</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0E1A33;--navy:#1B2B4B;--teal:#2E9C88;--teal-l:#E3F3EF;--gold:#E9A93A;--gold-l:#FBF0DA;--ice:#F3F6FA;--ink:#16213A;--muted:#5A6479;--line:#DCE3EC;--coral:#C8634B;--coral-l:#F8E6E1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:var(--ice);font-size:15.5px;line-height:1.55}
+.page{max-width:1100px;margin:0 auto;padding:0 20px 48px}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,serif;letter-spacing:-.02em;line-height:1.1}
+header{background:var(--night);color:#fff;padding:34px 0 30px;margin-bottom:24px}
+header .page{padding-bottom:0}
+.prep{font-size:13.5px;color:#A9B6CC}
+header h1{font-size:clamp(28px,4vw,42px);font-weight:800;margin:10px 0 8px}
+header p{color:#C9D3E3;max-width:70ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:13.5px;color:#A9B6CC}
+.meta b{color:#fff;font-weight:600}
+.hero{background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:14px;padding:22px 24px;margin-bottom:20px}
+.hero .k{font-size:13px;font-weight:600;color:var(--teal)}
+.hero h2{font-size:clamp(22px,2.8vw,30px);margin:6px 0 8px}
+.hero p{color:var(--muted);max-width:80ch}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.kpi span{font-size:13px;color:var(--muted)}
+.kpi b{display:block;font-family:"Bricolage Grotesque",serif;font-size:30px;font-weight:800;margin-top:2px}
+.kpi small{color:var(--muted);font-size:12.5px}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;margin-bottom:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card h3{font-size:19px;margin-bottom:4px}
+.card .sub{font-size:13px;color:var(--muted);margin-bottom:14px}
+.bar{display:grid;grid-template-columns:205px 1fr 34px;align-items:center;gap:10px;margin:8px 0;font-size:14.5px}
+.bar .t{height:14px;background:var(--ice);border-radius:7px;overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:7px;background:var(--teal)}
+.bar .t i.gold{background:var(--gold)}
+.bar .t i.soft{background:#9FCFC5}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.clin{display:grid;grid-template-columns:150px 1fr 92px;align-items:center;gap:10px;margin:9px 0;font-size:14.5px}
+.clin .t{height:22px;background:var(--ice);border-radius:6px;position:relative;overflow:hidden}
+.clin .t i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);border-radius:6px}
+.clin .t em{position:absolute;left:8px;top:2px;font-style:normal;font-size:12.5px;color:#fff;font-weight:600}
+.clin b{text-align:right;font-variant-numeric:tabular-nums}
+.clin small{color:var(--muted);font-weight:400}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}
+.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}
+.q p{font-family:"Bricolage Grotesque",serif;font-size:17px;line-height:1.3;margin-bottom:10px}
+.q span{font-size:12.5px;color:var(--muted)}
+.q .tag{display:inline-block;background:var(--teal-l);color:var(--teal);font-weight:600;font-size:11.5px;padding:2px 8px;border-radius:999px;margin-bottom:8px}
+.watch{border-left:6px solid var(--coral)}
+.watch li{margin:10px 0 10px 18px}
+.watch li b{color:var(--coral)}
+.acts{border-left:6px solid var(--gold)}
+.acts ol{margin-left:20px}
+.acts li{margin:10px 0}
+.acts li b{display:block}
+.method{font-size:13px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:20px}
+.method b{color:var(--ink)}
+footer{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--navy);font-weight:600}
+@media (max-width:860px){.kpis{grid-template-columns:1fr 1fr}.grid,.quotes{grid-template-columns:1fr}.bar{grid-template-columns:150px 1fr 30px}.clin{grid-template-columns:110px 1fr 80px}}
+@media print{body{background:#fff;font-size:12.5px}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}.card,.kpi,.q,.hero{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="page">
+  <div class="prep">Prepared for David Dalton and the PhysioCare team · 4 December 2026</div>
+  <h1>What your patients say</h1>
+  <p>A one-page look at PhysioCare's public reviews across your Dublin clinics: what patients praise, what they come in for, and a few things worth a closer look.</p>
+  <div class="meta"><span><b>26</b> written reviews read in full</span><span><b>317</b> star ratings counted across 5 clinics</span><span>Sources: <b>Doctify</b>, <b>WhatClinic</b>, <b>physio.ie</b></span></div>
+</div></header>
+
+<div class="page">
+
+<div class="hero">
+  <div class="k">The headline</div>
+  <h2>Patients leave knowing what's wrong and what to do about it.</h2>
+  <p>The three things patients mention most are tied: clear explanations, the take-home exercise programme, and how professional and knowledgeable the physio is (8 of 26 reviews each). Together they describe the "fix, manage or refer" promise working as intended: people value understanding their problem and having a plan to follow at home.</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><span>Average Doctify rating</span><b>4.88 / 5</b><small>weighted across 317 ratings</small></div>
+  <div class="kpi"><span>Highest-rated clinic</span><b>Blanchardstown</b><small>4.92 from 114 ratings</small></div>
+  <div class="kpi"><span>Reviews mentioning exercises</span><b>8 of 26</b><small>joint top theme</small></div>
+  <div class="kpi"><span>Negative reviews found</span><b>0</b><small>lowest rating seen: 4 / 5</small></div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h3>What patients praise</h3>
+    <div class="sub">Number of the 26 written reviews that mention each theme (a review can mention several)</div>
+    <div class="bar"><span>Clear explanations</span><div class="t"><i style="width:100%"></i></div><b>8</b></div>
+    <div class="bar"><span>Take-home exercise programme</span><div class="t"><i style="width:100%"></i></div><b>8</b></div>
+    <div class="bar"><span>Professional &amp; knowledgeable</span><div class="t"><i style="width:100%"></i></div><b>8</b></div>
+    <div class="bar"><span>Thorough assessment</span><div class="t"><i class="soft" style="width:75%"></i></div><b>6</b></div>
+    <div class="bar"><span>Friendly staff</span><div class="t"><i class="soft" style="width:75%"></i></div><b>6</b></div>
+    <div class="bar"><span>Put at ease, reassuring</span><div class="t"><i class="soft" style="width:50%"></i></div><b>4</b></div>
+    <div class="bar"><span>Listens</span><div class="t"><i class="soft" style="width:25%"></i></div><b>2</b></div>
+    <div class="bar"><span>Patients come back</span><div class="t"><i class="soft" style="width:25%"></i></div><b>2</b></div>
+    <div class="bar"><span>Clean, on time, evening slots</span><div class="t"><i class="soft" style="width:25%"></i></div><b>2</b></div>
+  </div>
+  <div class="card">
+    <h3>Ratings by clinic</h3>
+    <div class="sub">Doctify average rating and number of ratings</div>
+    <div class="clin"><span>Blanchardstown</span><div class="t"><i style="width:98.4%"></i><em>4.92</em></div><b>114 <small>ratings</small></b></div>
+    <div class="clin"><span>Mount Merrion</span><div class="t"><i style="width:98.2%"></i><em>4.91</em></div><b>38 <small>ratings</small></b></div>
+    <div class="clin"><span>Castleknock</span><div class="t"><i style="width:98.0%"></i><em>4.90</em></div><b>42 <small>ratings</small></b></div>
+    <div class="clin"><span>Butterfield</span><div class="t"><i style="width:97.4%"></i><em>4.87</em></div><b>40 <small>ratings</small></b></div>
+    <div class="clin"><span>Rathfarnham</span><div class="t"><i style="width:96.0%"></i><em>4.80</em></div><b>83 <small>ratings</small></b></div>
+    <div class="clin"><span>Lucan</span><div class="t"></div><b><small>not listed</small></b></div>
+    <p class="note">All five listed clinics sit between 4.80 and 4.92. Rathfarnham is the only one below 4.85, and it's also the second-busiest by ratings.</p>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h3>What patients come in for</h3>
+    <div class="sub">Conditions tagged by patients in their reviews of two of your physios (64 reviews)</div>
+    <div class="bar"><span>Lower back pain</span><div class="t"><i class="gold" style="width:100%"></i></div><b>26</b></div>
+    <div class="bar"><span>Leg pain</span><div class="t"><i class="gold" style="width:54%"></i></div><b>14</b></div>
+    <div class="bar"><span>Shoulder pain</span><div class="t"><i class="gold" style="width:38%"></i></div><b>10</b></div>
+    <div class="bar"><span>Sports injuries</span><div class="t"><i class="gold" style="width:38%"></i></div><b>10</b></div>
+    <div class="bar"><span>Knee pain</span><div class="t"><i class="gold" style="width:35%"></i></div><b>9</b></div>
+    <div class="bar"><span>Neck pain</span><div class="t"><i class="gold" style="width:27%"></i></div><b>7</b></div>
+    <p class="note">Lower back pain is nearly twice the next condition. Blanchardstown is also tagged for knee pain (12) and exercise advice (11) on Doctify.</p>
+  </div>
+  <div class="card">
+    <h3>Individual physio ratings</h3>
+    <div class="sub">Doctify ratings shown in clinic search listings</div>
+    <div class="clin"><span>Steven Flett</span><div class="t"><i style="width:100%"></i><em>5.00</em></div><b>28 <small>ratings</small></b></div>
+    <div class="clin"><span>David Dalton</span><div class="t"><i style="width:100%"></i><em>5.00</em></div><b>37 <small>ratings</small></b></div>
+    <div class="clin"><span>Rory Mongey</span><div class="t"><i style="width:99.6%"></i><em>4.98</em></div><b>44 <small>ratings</small></b></div>
+    <div class="clin"><span>Maya Ishchuk</span><div class="t"><i style="width:99.6%"></i><em>4.98</em></div><b>16 <small>ratings</small></b></div>
+    <div class="clin"><span>Zayed Bajilan</span><div class="t"><i style="width:97.4%"></i><em>4.87</em></div><b>20 <small>ratings</small></b></div>
+    <p class="note">Every physio we could see is rated 4.87 or higher. Rory Mongey has the most ratings.</p>
+  </div>
+</div>
+
+<div class="quotes">
+  <div class="q"><div class="tag">Clear explanations</div><p>"Excellent physiotherapist. Clear communicator. Highly recommend."</p><span>Doctify patient, Oct 2024</span></div>
+  <div class="q"><div class="tag">Exercise programme</div><p>"Excellent great listener and great at explaining the importance of exercise"</p><span>Doctify patient, Sep 2024</span></div>
+  <div class="q"><div class="tag">Put at ease</div><p>"I was put at ease straight away and felt really comfortable about my treatment."</p><span>Una, physio.ie</span></div>
+</div>
+
+<div class="grid">
+  <div class="card watch">
+    <h3>Worth a closer look</h3>
+    <div class="sub">Small things, but each one is easy to act on</div>
+    <ul>
+      <li><b>Your Doctify reviews may not be showing.</b> Doctify's search listings show 317 ratings across your clinics, but when we opened each clinic's own Doctify page it showed "0 reviews" and "not actively collecting reviews right now". The newest written reviews we could find there were from December 2024. A patient checking you on Doctify today may not see any of your reviews.</li>
+      <li><b>Session length versus home work.</b> One patient (4.3 / 5) felt 20 to 30 minute sessions were short and that most of the work was left to them at home. It's the only mild complaint we found, but it's the flip side of your biggest strength.</li>
+      <li><b>Enquiry response at Rathfarnham.</b> WhatClinic gives PhysioCare Rathfarnham a ServiceScore of 6.2 out of 10, from 9 enquiries. That score reflects how quickly and fully enquiries through WhatClinic are answered, not the care itself.</li>
+    </ul>
+  </div>
+  <div class="card acts">
+    <h3>Three easy wins</h3>
+    <div class="sub">Based only on what the reviews show</div>
+    <ol>
+      <li><b>Check your Doctify settings.</b>If review collection or display has been switched off, turning it back on would put 300+ ratings at 4.8–4.9 in front of new patients.</li>
+      <li><b>Say what patients already say.</b>"You'll leave knowing what's wrong and exactly what to do at home" is the message in your reviews. It's worth using on your booking page and in Google posts.</li>
+      <li><b>Frame the home programme at the first visit.</b>A one-line explanation of why short sessions plus home exercises work faster could turn the one niggle into another strength.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="method"><b>How we made this.</b> We read every public written review we could access on 4 December 2026: 20 on Doctify (from two physio profiles), 6 testimonials on physio.ie, and WhatClinic ratings. Each review was tagged by theme by hand, and one review can count towards several themes. Star ratings and counts come from Doctify's public clinic and physio listings. Google reviews weren't included because they couldn't be read in full. Quotes are short excerpts from public reviews. No data was requested from PhysioCare.</div>
+
+<footer>
+  <span>Prepared by <b>The Northlight Data team</b>. Yours to keep and share.</span>
+  <a href="https://thenorthlightdata.com">thenorthlightdata.com</a>
+</footer>
+</div>
+</body>
+</html>
