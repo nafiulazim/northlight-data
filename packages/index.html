@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Packages and prices · Northlight Data</title>
+<meta name="description" content="Two fixed-price packages: a clear dashboard in 7 days, or a monthly report that builds itself. Fixed scope, fixed price, no surprises.">
+<meta name="theme-color" content="#0E1A33">
+<meta property="og:title" content="Northlight Data">
+<meta property="og:description" content="Clear dashboards, reporting and practical AI for businesses and mission-driven organisations.">
+<meta property="og:image" content="/work/business-thumb.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22108%22%20fill%3D%22%231B2B4B%22/%3E%3Crect%20x%3D%22112%22%20y%3D%22300%22%20width%3D%2272%22%20height%3D%22112%22%20rx%3D%2216%22%20fill%3D%22%23F2B84B%22/%3E%3Crect%20x%3D%22220%22%20y%3D%22232%22%20width%3D%2272%22%20height%3D%22180%22%20rx%3D%2216%22%20fill%3D%22%23FFFFFF%22/%3E%3Crect%20x%3D%22328%22%20y%3D%22172%22%20width%3D%2272%22%20height%3D%22240%22%20rx%3D%2216%22%20fill%3D%22%23FFFFFF%22/%3E%3Cpath%20d%3D%22M364%2062%20L374%20104%20L416%20114%20L374%20124%20L364%20166%20L354%20124%20L312%20114%20L354%20104%20Z%22%20fill%3D%22%23F2B84B%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0E1A33;--navy:#1B2B4B;--teal:#3FB5A0;--teal-d:#23806F;--gold:#F2B84B;--ice:#F3F6FA;--ink:#16213A;--muted:#566079;--line:#DCE3EC;--on-dark:#E8EEF7;--on-dark-m:#A9B6CC;
+--display:"Bricolage Grotesque",Georgia,serif;--body:"IBM Plex Sans",system-ui,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--ice)}
+a{color:inherit}.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+h1,h2,h3{font-family:var(--display);font-weight:650;line-height:1.1;letter-spacing:-.02em}
+header{background:var(--night);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand svg{width:40px;height:40px}
+.brand b{font-family:var(--display);font-size:20px;display:block;line-height:1}.brand small{color:var(--teal);letter-spacing:.3em;font-size:11px;font-weight:600}
+.nl{display:flex;gap:22px;align-items:center;font-size:15px}.nl a{text-decoration:none;color:var(--on-dark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--gold);color:var(--night)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.hero{background:var(--night);color:#fff;padding:56px 0 120px}
+.hero h1{font-size:clamp(34px,5vw,58px);max-width:18ch}.hero p{color:var(--on-dark-m);font-size:19px;max-width:58ch;margin-top:16px}
+.kicker{color:var(--gold);font-weight:600;font-size:15px;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:-80px}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.5vw,40px);display:flex;flex-direction:column;box-shadow:0 20px 50px -30px rgba(14,26,51,.35)}
+.card.feat{border:2px solid var(--teal)}
+.tag{align-self:flex-start;background:#E4F5F1;color:var(--teal-d);font-weight:600;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.card h2{font-size:clamp(26px,2.6vw,32px)}.for{color:var(--muted);margin:8px 0 18px}
+.price{font-family:var(--display);font-size:46px;font-weight:800;line-height:1}.price small{font-size:16px;font-weight:500;color:var(--muted);font-family:var(--body)}
+.sub{color:var(--muted);font-size:15px;margin:6px 0 20px}
+ul.t{list-style:none;display:grid;gap:9px;margin-bottom:22px}ul.t li{padding-left:28px;position:relative}
+ul.t li::before{content:"";position:absolute;left:2px;top:7px;width:14px;height:8px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
+.ex{background:var(--ice);border-radius:14px;padding:14px 16px;font-size:15px;color:var(--muted);margin-bottom:24px}.ex b{color:var(--ink)}
+.card .btn{margin-top:auto}
+section{padding:72px 0}section h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:24px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.step b{font-family:var(--display);color:var(--teal-d);font-size:28px;display:block}
+.step h3{font-size:19px;margin:6px 0}.step p{color:var(--muted);font-size:15px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:16px 32px}.faq h3{font-size:18px;margin-bottom:4px}.faq p{color:var(--muted);font-size:16px}
+.cta{background:var(--navy);color:#fff;border-radius:28px;padding:clamp(28px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta p{color:var(--on-dark-m);max-width:52ch;margin-top:8px}
+footer{padding:32px 0;color:var(--muted);font-size:14px}
+@media(max-width:820px){.cards,.faq{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.nl a:not(.btn){display:none}}
+</style>
+</head><body>
+<header><div class="wrap"><nav><a class="brand" href="/" href="#top" aria-label="Northlight Data home">
+    <svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="108" fill="#1B2B4B"/><rect class="b1" x="112" y="300" width="72" height="112" rx="16" fill="#F2B84B"/><rect class="b2" x="220" y="232" width="72" height="180" rx="16" fill="#FFFFFF"/><rect class="b3" x="328" y="172" width="72" height="240" rx="16" fill="#FFFFFF"/><path class="st" d="M364 62 L374 104 L416 114 L374 124 L364 166 L354 124 L312 114 L354 104 Z" fill="#F2B84B"/></svg><span><b>Northlight</b><small>DATA</small></span></a>
+<div class="nl"><a href="/#services">Services</a><a href="/#work">Work</a><a href="/packages/">Packages</a><a class="btn" href="#start">Get started</a></div></nav></div>
+<div class="hero"><div class="wrap"><div class="kicker">Packages and prices</div>
+<h1>Fixed scope. Fixed price. No surprises.</h1>
+<p>Two simple ways to work with us. You know exactly what you get, when you get it, and what it costs before we start.</p></div></div></header>
+
+<main class="wrap">
+<div class="cards">
+ <article class="card">
+  <span class="tag">Most popular first step</span>
+  <h2>Dashboard in 7 days</h2>
+  <p class="for">For teams who have the numbers in spreadsheets but can't see what they mean.</p>
+  <div class="price">US$450 <small>one-off</small></div>
+  <p class="sub">Delivered within 7 working days of receiving your data.</p>
+  <ul class="t">
+   <li>One clear, interactive dashboard built from your existing data</li>
+   <li>One data source: Excel, Google Sheets, CSV or KoboToolbox</li>
+   <li>Up to 6 charts or key figures, chosen with you</li>
+   <li>Works in Power BI, Looker Studio or a simple web link</li>
+   <li>Data tidied up so the numbers add up</li>
+   <li>One round of changes and a 30-minute walkthrough</li>
+   <li>Short guide so your team can update it themselves</li>
+  </ul>
+  <div class="ex"><b>Good for:</b> sales by branch, bookings and no-shows, programme reach by district, survey results, donor indicators.</div>
+  <a class="btn" href="mailto:hello@thenorthlightdata.com?subject=Dashboard%20in%207%20days">Book this package</a>
+ </article>
+ <article class="card feat">
+  <span class="tag">Saves hours every month</span>
+  <h2>Monthly report on autopilot</h2>
+  <p class="for">For teams who rebuild the same report by hand every month, for a manager, a board or a donor.</p>
+  <div class="price">US$950 <small>setup</small></div>
+  <p class="sub">Delivered within 3 weeks. Optional care plan: US$120/month.</p>
+  <ul class="t">
+   <li>Your monthly report rebuilt so it updates itself from your data</li>
+   <li>Up to 3 data sources connected (sheets, forms, survey tools)</li>
+   <li>A live dashboard plus a ready-to-send PDF or slide summary</li>
+   <li>Automatic checks that flag missing or odd numbers</li>
+   <li>Your indicators, targets and wording, not a template</li>
+   <li>Two rounds of changes and a 60-minute handover</li>
+   <li>Care plan: fixes, small changes and a monthly check that it ran correctly</li>
+  </ul>
+  <div class="ex"><b>Good for:</b> monthly management packs, multi-site performance, donor and M&amp;E progress reports, board updates.</div>
+  <a class="btn" href="mailto:hello@thenorthlightdata.com?subject=Monthly%20report%20on%20autopilot">Book this package</a>
+ </article>
+</div>
+
+<section id="start"><h2>How it works</h2>
+<div class="steps">
+ <div class="step"><b>1</b><h3>Free 20-minute call</h3><p>You show us the spreadsheet or report. We tell you honestly if a package fits.</p></div>
+ <div class="step"><b>2</b><h3>Clear one-page scope</h3><p>What we'll build, by when, for the fixed price. Nothing starts until you agree.</p></div>
+ <div class="step"><b>3</b><h3>We build</h3><p>You see a first version halfway through, so there are no surprises at the end.</p></div>
+ <div class="step"><b>4</b><h3>Handover</h3><p>Walkthrough, short guide, and it's yours. Pay 50% to start, 50% on delivery.</p></div>
+</div></section>
+
+<section style="padding-top:0"><h2>Common questions</h2>
+<div class="faq">
+ <div><h3>What if my data is messy?</h3><p>That's normal. Tidying it is included. If it needs much more work than expected, we tell you before doing anything extra.</p></div>
+ <div><h3>Do I need special software?</h3><p>No. We use what you already have, or free tools. Power BI and Looker Studio both have free options.</p></div>
+ <div><h3>Is my data safe?</h3><p>We only use the data needed, keep it private, never share it, and delete our copy after handover if you ask.</p></div>
+ <div><h3>Need something bigger or different?</h3><p>Larger systems, AI document processing or training are quoted separately, again as a fixed price.</p></div>
+ <div><h3>How do I pay?</h3><p>By bank transfer, Wise or PayPal. Prices are in US dollars; we can invoice in your currency.</p></div>
+ <div><h3>What if I'm not happy?</h3><p>If the first version misses the mark, we rework it. If we still can't get it right, you don't pay the second half.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="cta"><div><h2 style="margin:0;color:#fff">Not sure which one fits?</h2><p>Send us a screenshot of the report or spreadsheet you're struggling with. We'll reply within one working day with an honest suggestion.</p></div>
+<a class="btn" href="mailto:hello@thenorthlightdata.com?subject=Which%20package%20fits%3F">Email us</a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Northlight Data · <a href="/">thenorthlightdata.com</a> · hello@thenorthlightdata.com</div></footer>
+</body></html>
